@@ -21,12 +21,12 @@ I currently work at **Truth Commerce**, where I also advise clients on their mar
 
 <p>
   <a href="https://andrenavarronutri.cloud"><img src="./assets/andre-navarro.svg" width="49%" alt="André Navarro, nutricionista comportamental. Ver o site no ar."></a>
-  <a href="https://punchline-two.vercel.app"><img src="./assets/punchline.svg" width="49%" alt="Punchline, barbearia clássica. Ver o site no ar."></a>
+  <a href="https://www.punchlines.com.br/"><img src="./assets/punchline.svg" width="49%" alt="Punchline, barbearia clássica. Ver o site no ar."></a>
 </p>
 
 **[André Navarro](https://andrenavarronutri.cloud)**: landing page de um nutricionista que atende em Araraquara (SP) e online, com perguntas frequentes, contato e consentimento de cookies.
 
-**[Punchline](https://punchline-two.vercel.app)**: landing page de uma barbearia em Nova Santa Rita (RS), com animações de scroll, galeria e chamada para agendamento. [Ver o código](https://github.com/cleberlima10/Punchline)
+**[Punchline](https://www.punchlines.com.br/)**: landing page de uma barbearia em Nova Santa Rita (RS), com animações de scroll, galeria e chamada para agendamento. [Ver o código](https://github.com/cleberlima10/Punchline)
 
 ## Tecnologias
 

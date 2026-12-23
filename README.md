@@ -17,15 +17,24 @@ Sou desenvolvedor de software, bacharel em Ciência da Computação, com base s�
 - 🔗 Tenho experiência com APIs REST e integrações com os ERPs Bling e Tiny
 - 🧭 Já coordenei projetos e equipes, então sei ligar a necessidade do negócio à solução técnica
 
-## 🚀 Projeto em destaque
+## 🚀 Projetos em destaque
 
-### [Punchline Barbearia](https://github.com/cleberlima10/Punchline)
-
-Landing page de uma barbearia em Nova Santa Rita (RS), com animações de scroll, galeria e chamada para agendamento.
-
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion`
-
-**[Ver o site no ar →](https://punchline-two.vercel.app)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>André Navarro Nutricionista</h3>
+      <p>Landing page de um nutricionista comportamental que atende em Araraquara (SP) e online, com apresentação, perguntas frequentes, contato e consentimento de cookies.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <p><a href="https://andrenavarronutri.cloud"><b>Ver o site no ar →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Punchline Barbearia</h3>
+      <p>Landing page de uma barbearia em Nova Santa Rita (RS), com animações de scroll, galeria e chamada para agendamento.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code> <code>Framer Motion</code></p>
+      <p><a href="https://punchline-two.vercel.app"><b>Ver o site no ar →</b></a> · <a href="https://github.com/cleberlima10/Punchline">Código</a></p>
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tecnologias
 
